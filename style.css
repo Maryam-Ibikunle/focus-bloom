@@ -1,0 +1,100 @@
+
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    #body{
+        background-color: rgb(254, 245, 234);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: fit-content;
+       padding-left: 30px;
+       padding-right: 30px;
+    }
+    #top{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 35px;
+        padding-bottom: 10px;
+    }
+    #emoji{
+        font-size: 50px;
+    }
+    #time{
+        font-size: 50px;
+        padding: 25px;
+        border: 6px solid #e85a4f;
+        border-radius: 150px;
+        margin-bottom: 20px;
+    }
+    #buttons{
+        display: flex;
+        flex-direction: column;
+    }
+    #up{
+        justify-content: space-between;
+        align-items: center;
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    #start{
+        font-size: 20px;
+        width: 120px;
+        padding: 3px;
+        border: 0px;
+        border-radius: 5px;
+        background-color: #e85a4f;
+        color: white;
+        margin-right: 10px;
+    }
+    #reset{
+        font-size: 20px;
+        width: 70px;
+        padding: 3px;
+        border: 1px solid black;
+        border-radius: 10px;
+        background-color: transparent;
+        color: black;
+    }
+   
+    #focus{
+        font-size: 15px;
+        width: 100px;
+        padding: 5px;
+        margin: 0;
+        border: 0px;
+        border-radius: 10px;
+        background-color: #e85a4f;
+        color: white;
+    }
+    #down{
+        display: flex;
+        align-items: center;
+    }
+    #last{
+        border-top: 1px solid;
+        border-bottom: 1px solid;
+        border-right: 1px solid;
+        border-radius: 5px;
+        width: 150px;
+    }
+    #sbreak{
+        margin: 0;
+        border: 0;
+        background-color: transparent;
+    }
+    #lbreak{
+        margin: 0;
+        border: 0;
+        background-color: transparent;
+    }
+    button{
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: black;
+    }
